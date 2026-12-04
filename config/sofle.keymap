@@ -105,8 +105,8 @@
 
             bindings = <
 &kp F12 &kp F1         &kp F2         &kp F3     &kp F4         &kp F5                          &kp F6         &kp F7    &kp F8        &kp F9     &kp F10   &kp F11
-&none   &alt_tab       &kp LA(SPACE)  &kp LC(F)  &kp LS(LG(S))  &kp LS(LG(T))                   &kp PG_UP      &kp HOME  &kp UP        &kp END    &kp CAPS  &none
-&none   &kp LC(S)      &kp LC(SLASH)  &kp LSHFT  &kp LCTRL      &none                           &kp PAGE_DOWN  &kp LEFT  &kp DOWN      &kp RIGHT  &kp DEL   &kp RET
+&none   &kp LEFT_ALT   &kp TAB        &kp LC(F)  &kp LS(LG(S))  &kp LS(LG(T))                   &kp PG_UP      &kp HOME  &kp UP        &kp END    &kp CAPS  &none
+&none   &kp LC(S)      &kp LC(SLASH)  &kp LSHFT  &kp LCTRL      &kp LA(SPACE)                           &kp PAGE_DOWN  &kp LEFT  &kp DOWN      &kp RIGHT  &kp DEL   &kp RET
 &none   &kp LC(Z)      &kp LC(X)      &kp LC(C)  &td_pegar      &kp LC(Y)     &kp LC(S) &kp LC(W) &kp LC(BSPC) &kp BSPC  &none         &none      &none     &none
                        &trans         &trans     &trans         &trans        &trans    &trans    &trans       &trans    &trans        &trans
             >;
