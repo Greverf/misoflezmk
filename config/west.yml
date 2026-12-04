@@ -7,10 +7,10 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: v0.3
+      revision: 4dd95d7
       import: app/west.yml
     - name: prospector-zmk-module
       remote: Greverf
-      revision: feat/new-status-screens
+      revision: 6663ce2
   self:
     path: config
